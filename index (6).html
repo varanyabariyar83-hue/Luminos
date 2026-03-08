@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>LUMINOS — Future of Design</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=DM+Mono:wght@300;400;500&family=Syne:wght@400;600;700;800&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- Custom Cursor -->
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-follower" id="cursorFollower"></div>
+
+  <!-- Noise Overlay -->
+  <div class="noise"></div>
+
+  <!-- Navigation -->
+  <nav class="nav" id="nav">
+    <div class="nav-logo">LUMINOS</div>
+    <ul class="nav-links">
+      <li><a href="#work" class="nav-link">Work</a></li>
+      <li><a href="#services" class="nav-link">Services</a></li>
+      <li><a href="#about" class="nav-link">About</a></li>
+      <li><a href="#contact" class="nav-link">Contact</a></li>
+    </ul>
+    <div class="nav-cta">
+      <span class="status-dot"></span>
+      <span>Available 2026</span>
+    </div>
+    <button class="hamburger" id="hamburger" aria-label="Menu">
+      <span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- Mobile Menu -->
+  <div class="mobile-menu" id="mobileMenu">
+    <ul>
+      <li><a href="#work" class="mobile-link">Work</a></li>
+      <li><a href="#services" class="mobile-link">Services</a></li>
+      <li><a href="#about" class="mobile-link">About</a></li>
+      <li><a href="#contact" class="mobile-link">Contact</a></li>
+    </ul>
+  </div>
+
+  <!-- Hero Section -->
+  <section class="hero" id="hero">
+    <div class="hero-bg">
+      <div class="orb orb-1"></div>
+      <div class="orb orb-2"></div>
+      <div class="orb orb-3"></div>
+      <div class="grid-lines"></div>
+    </div>
+    <div class="hero-content">
+      <div class="hero-tag reveal">
+        <span class="mono">✦ Studio · Est. 2020</span>
+      </div>
+      <h1 class="hero-title">
+        <span class="line reveal delay-1">We craft</span>
+        <span class="line italic reveal delay-2">experiences</span>
+        <span class="line reveal delay-3">beyond ordinary</span>
+      </h1>
+      <p class="hero-sub reveal delay-4">
+        A design studio at the intersection of art,<br />technology, and human emotion.
+      </p>
+      <div class="hero-actions reveal delay-5">
+        <a href="#work" class="btn btn-primary">Explore Work</a>
+        <a href="#contact" class="btn btn-ghost">Start a Project →</a>
+      </div>
+    </div>
+    <div class="hero-scroll">
+      <div class="scroll-line"></div>
+      <span class="mono">scroll</span>
+    </div>
+    <div class="hero-counter reveal delay-5">
+      <div class="counter-item">
+        <span class="counter-num" data-target="120">0</span><span>+</span>
+        <p>Projects</p>
+      </div>
+      <div class="counter-item">
+        <span class="counter-num" data-target="48">0</span><span>+</span>
+        <p>Clients</p>
+      </div>
+      <div class="counter-item">
+        <span class="counter-num" data-target="6">0</span>
+        <p>Years</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Marquee Banner -->
+  <div class="marquee-wrapper">
+    <div class="marquee-track">
+      <span>Branding</span><span class="dot">✦</span>
+      <span>Web Design</span><span class="dot">✦</span>
+      <span>Motion</span><span class="dot">✦</span>
+      <span>Strategy</span><span class="dot">✦</span>
+      <span>Art Direction</span><span class="dot">✦</span>
+      <span>UX/UI</span><span class="dot">✦</span>
+      <span>Branding</span><span class="dot">✦</span>
+      <span>Web Design</span><span class="dot">✦</span>
+      <span>Motion</span><span class="dot">✦</span>
+      <span>Strategy</span><span class="dot">✦</span>
+      <span>Art Direction</span><span class="dot">✦</span>
+      <span>UX/UI</span><span class="dot">✦</span>
+    </div>
+  </div>
+
+  <!-- Work Section -->
+  <section class="work" id="work">
+    <div class="section-header reveal">
+      <span class="mono section-label">02 — Selected Work</span>
+      <h2>Projects that <em>define</em> us</h2>
+    </div>
+    <div class="projects-grid">
+
+      <article class="project-card reveal" data-index="01">
+        <div class="project-img">
+          <div class="project-placeholder" style="--c1:#ff6b35;--c2:#f7c59f;"></div>
+          <div class="project-overlay">
+            <span class="project-link">View Case →</span>
+          </div>
+        </div>
+        <div class="project-info">
+          <span class="mono project-num">01</span>
+          <h3>Aura — Brand Identity</h3>
+          <p>Luxury wellness brand redefined through colour and form.</p>
+          <div class="project-tags">
+            <span>Branding</span><span>Print</span><span>Motion</span>
+          </div>
+        </div>
+      </article>
+
+      <article class="project-card reveal delay-1" data-index="02">
+        <div class="project-img">
+          <div class="project-placeholder" style="--c1:#6c63ff;--c2:#a8edea;"></div>
+          <div class="project-overlay">
+            <span class="project-link">View Case →</span>
+          </div>
+        </div>
+        <div class="project-info">
+          <span class="mono project-num">02</span>
+          <h3>Nebula — Digital Platform</h3>
+          <p>A data-heavy SaaS reimagined with clarity and elegance.</p>
+          <div class="project-tags">
+            <span>UI/UX</span><span>Dev</span>
+          </div>
+        </div>
+      </article>
+
+      <article class="project-card reveal delay-2" data-index="03">
+        <div class="project-img large">
+          <div class="project-placeholder" style="--c1:#0f3460;--c2:#e94560;"></div>
+          <div class="project-overlay">
+            <span class="project-link">View Case →</span>
+          </div>
+        </div>
+        <div class="project-info">
+          <span class="mono project-num">03</span>
+          <h3>Epoch — Editorial Magazine</h3>
+          <p>A print-to-digital experience that challenges conventions.</p>
+          <div class="project-tags">
+            <span>Editorial</span><span>Typography</span><span>Web</span>
+          </div>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- Services Section -->
+  <section class="services" id="services">
+    <div class="section-header reveal">
+      <span class="mono section-label">03 — What We Do</span>
+      <h2>Services built for <em>impact</em></h2>
+    </div>
+    <div class="services-list">
+      <div class="service-item reveal" data-num="01">
+        <div class="service-icon">◈</div>
+        <div class="service-body">
+          <h3>Brand Identity</h3>
+          <p>Logos, systems, guidelines, and the full visual language your brand needs to stand out.</p>
+        </div>
+        <div class="service-arrow">→</div>
+      </div>
+      <div class="service-item reveal delay-1" data-num="02">
+        <div class="service-icon">◉</div>
+        <div class="service-body">
+          <h3>Web & Digital Design</h3>
+          <p>High-performance, accessible, and visually stunning websites and applications.</p>
+        </div>
+        <div class="service-arrow">→</div>
+      </div>
+      <div class="service-item reveal delay-2" data-num="03">
+        <div class="service-icon">◆</div>
+        <div class="service-body">
+          <h3>Motion & Animation</h3>
+          <p>Bringing your brand to life through purposeful movement and cinematic storytelling.</p>
+        </div>
+        <div class="service-arrow">→</div>
+      </div>
+      <div class="service-item reveal delay-3" data-num="04">
+        <div class="service-icon">◇</div>
+        <div class="service-body">
+          <h3>Creative Strategy</h3>
+          <p>Research-backed creative direction that aligns vision with measurable outcomes.</p>
+        </div>
+        <div class="service-arrow">→</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About / Quote Section -->
+  <section class="about" id="about">
+    <div class="about-inner reveal">
+      <span class="mono section-label">04 — Philosophy</span>
+      <blockquote>
+        "Design is not decoration.<br />
+        It is the <em>architecture of feeling</em>."
+      </blockquote>
+      <div class="about-grid">
+        <div class="about-text">
+          <p>We are a team of obsessive creators who believe that the best design is felt, not just seen. From strategy to execution, we partner with visionary brands to build work that lasts.</p>
+        </div>
+        <div class="about-stats">
+          <div class="stat">
+            <span>Awwwards</span>
+            <p>Site of the Day ×4</p>
+          </div>
+          <div class="stat">
+            <span>FWA</span>
+            <p>Featured of the Month</p>
+          </div>
+          <div class="stat">
+            <span>Behance</span>
+            <p>Featured Studio</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section class="contact" id="contact">
+    <div class="contact-inner reveal">
+      <span class="mono section-label">05 — Let's Talk</span>
+      <h2>Have a project in mind?</h2>
+      <p>We'd love to hear about it. Drop us a message and we'll get back within 24 hours.</p>
+      <form class="contact-form" id="contactForm" novalidate>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="name">Name</label>
+            <input type="text" id="name" placeholder="Your full name" required />
+          </div>
+          <div class="form-group">
+            <label for="email">Email</label>
+            <input type="email" id="email" placeholder="you@example.com" required />
+          </div>
+        </div>
+        <div class="form-group">
+          <label for="message">Message</label>
+          <textarea id="message" rows="5" placeholder="Tell us about your project..." required></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary btn-full">
+          <span class="btn-text">Send Message</span>
+          <span class="btn-icon">→</span>
+        </button>
+        <p class="form-success" id="formSuccess">✦ Message received! We'll be in touch soon.</p>
+      </form>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <div class="footer-logo">LUMINOS</div>
+        <p>Crafting the future of digital design, one pixel at a time.</p>
+      </div>
+      <div class="footer-links">
+        <div class="footer-col">
+          <h4>Studio</h4>
+          <a href="#">Work</a>
+          <a href="#">About</a>
+          <a href="#">Careers</a>
+        </div>
+        <div class="footer-col">
+          <h4>Connect</h4>
+          <a href="#">Instagram</a>
+          <a href="#">Twitter/X</a>
+          <a href="#">LinkedIn</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span class="mono">© 2026 Luminos Studio. All rights reserved.</span>
+      <span class="mono">Designed with obsession.</span>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
